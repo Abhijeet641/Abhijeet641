@@ -60,4 +60,4 @@ B.Tech in Computer Science, Dr. A.P.J. Abdul Kalam Technical University (expecte
 
 ---
 
-[Portfolio](https://career-portfolio-bice.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhijeet-kumar-singh-softwaredeveloper/) · [Resume](Abhijeet_Resume.pdf) · [GitHub](https://github.com/Abhijeet641) · [abhijeet6419@gmail.com](mailto:abhijeet6419@gmail.com)
+[Portfolio](https://career-portfolio-bice.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhijeet-kumar-singh-softwaredeveloper/) · [Resume]((https://drive.google.com/file/d/1lPnWzTpRhczITPX_dKgfYZAHVKcrNVgL/view?usp=drive_link)) · [GitHub](https://github.com/Abhijeet641) · [abhijeet6419@gmail.com](mailto:abhijeet6419@gmail.com)
